@@ -1,11 +1,3 @@
-#!/usr/bin/env python3
-"""
-Python PRoot VPS Manager
-- No apt/sudo required
-- No third-party Python packages
-- Stores all files beside this script
-- Supports x86_64 Linux hosts
-"""
 
 import copy
 import json
